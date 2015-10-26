@@ -26,6 +26,7 @@ _RFP_ | Request For Proposal| |
 ||Request/Response| Request–response (R/R) is used by computers to communicate to each other. It is a message exchange pattern in which a requestor sends a request message to a replier system which receives and processes the request, ultimately returning a message in response. It implements a two-way conversation. For simplicity, this pattern is typically implemented in a purely synchronous fashion, as in web service calls over HTTP, which holds a connection open and waits until the response is delivered or the timeout period expires. There are many ways to implement R/R. For most cases GLEIF will consider HTTP(s) and standard APIs, e.g. when implementing a “Challenge” service. GLEIF will also try to stick to synchronous ways to implement R/R.
 ||Service| A means of delivering value to customers by facilitating outcomes customers want to achieve without the ownership of specific costs and risks. The term ‘service’ is sometimes used as a synonym for core service, IT service or service package. (ITIL definition)
 ||Service Management|Service Management is a set of specialized organizational capabilities for providing value to customers and partners in the form of services.
+||Statutes
 
 Accreditation
 GLEIF grants the right of issuing new LEIs and of managing the related reference data to its partners. Every partner goes through an accreditation process, giving certification of competency, authority, and credibility.
