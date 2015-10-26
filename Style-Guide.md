@@ -6,6 +6,7 @@
  - "The" must be included when appropriate for full names (e.g. The Global Legal Entity Identifier Foundation) but must be omitted when the acronym is used (e.g. "...it is encumbent on GLEIF to ensure...")
 
 # Capitalisation
+ - terms from the GLEIS Terminology List should be capitalised to aid readers in looking them up in glossaries
 
 # Lists and bullet points
 
