@@ -20,26 +20,9 @@ _RFP_ | Request For Proposal| |
 |LE-RD|Legal Entity Reference Data|This is the key reference information that is connected to the LEI.
 |LOU|Local Operating Unit|In the context of this document - unless otherwise stated - it is implied that the LOU is accredited by the GLEIF
 ||Managing LOU|The LOU that is responsible for managing a given LEI.
-M
-Message
-
-A message is a discrete unit of communication intended by the source for consumption by some recipient or group of recipients. Messages are passed between programs or between components of a single program, for their own purposes. Messages have an envelope and content.
-P
-Pre-LOU
-
-Local Operating Units (LOUs) participating in the Interim Global Legal Entity Identifier System and endorsed by the ROC are referred to as endorsed pre-LOUs. All pre-LOUs desiring to become LOUs will undergo accreditation with the GLEIF.
-Publish/Subscribe
-
-Pub/sub is a sibling of the message queue paradigm, and is typically one part of a larger message-oriented middleware system. Most messaging systems support both the pub/sub and message queue models in their API, e.g. Java Message Service (JMS).
-R
-Request/Response
-
-Request–response (R/R) is used by computers to communicate to each other. It is a message exchange pattern in which a requestor sends a request message to a replier system which receives and processes the request, ultimately returning a message in response. It implements a two-way conversation. For simplicity, this pattern is typically implemented in a purely synchronous fashion, as in web service calls over HTTP, which holds a connection open and waits until the response is delivered or the timeout period expires. There are many ways to implement R/R. For most cases GLEIF will consider HTTP(s) and standard APIs, e.g. when implementing a “Challenge” service. GLEIF will also try to stick to synchronous ways to implement R/R.
-S
-Service
-
-A means of delivering value to customers by facilitating outcomes customers want to achieve without the ownership of specific costs and risks. The term ‘service’ is sometimes used as a synonym for core service, IT service or service package. (ITIL definition)
-Service Management
-
-Service Management is a set of specialized organizational capabilities for providing value to customers and partners in the form of services.
-
+||Message| A message is a discrete unit of communication intended by the source for consumption by some recipient or group of recipients. Messages are passed between programs or between components of a single program, for their own purposes. Messages have an envelope and content.
+||Pre-LOU|Local Operating Units (LOUs) participating in the Interim Global Legal Entity Identifier System and endorsed by the ROC are referred to as endorsed pre-LOUs. All pre-LOUs desiring to become LOUs will undergo accreditation with the GLEIF.
+|Pub/sub|Publish/Subscribe| Pub/sub is a sibling of the message queue paradigm, and is typically one part of a larger message-oriented middleware system. Most messaging systems support both the pub/sub and message queue models in their API, e.g. Java Message Service (JMS).
+||Request/Response| Request–response (R/R) is used by computers to communicate to each other. It is a message exchange pattern in which a requestor sends a request message to a replier system which receives and processes the request, ultimately returning a message in response. It implements a two-way conversation. For simplicity, this pattern is typically implemented in a purely synchronous fashion, as in web service calls over HTTP, which holds a connection open and waits until the response is delivered or the timeout period expires. There are many ways to implement R/R. For most cases GLEIF will consider HTTP(s) and standard APIs, e.g. when implementing a “Challenge” service. GLEIF will also try to stick to synchronous ways to implement R/R.
+||Service| A means of delivering value to customers by facilitating outcomes customers want to achieve without the ownership of specific costs and risks. The term ‘service’ is sometimes used as a synonym for core service, IT service or service package. (ITIL definition)
+||Service Management|Service Management is a set of specialized organizational capabilities for providing value to customers and partners in the form of services.
