@@ -29,4 +29,4 @@ Bullet points that contains whole sentences can follow both sets of rules above,
 
 # Spelling
 
-American English spelling to be used in all business communications and publications.
+American English spelling must be used in all business communications and publications.
