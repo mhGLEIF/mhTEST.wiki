@@ -47,3 +47,19 @@ Acronym  | Name |AKA| Definition |Notes | Int/Ext|
 |Pub/sub|Publish/Subscribe|| Pub/sub is a sibling of the message queue paradigm, and is typically one part of a larger message-oriented middleware system. Most messaging systems support both the pub/sub and message queue models in their API, e.g. Java Message Service (JMS).
 |RFP | Request For Proposal| |
 |UPI|Unique Product Identifier
+||Access Groups||Allowed customers of the service.
+||Aging Rate||Shows how old an LEI record is. The Aging Rate is needed for the monitoring of the yearly LEI record renewal.
+||Attended Service Operating Time||Time of reachability of GLEIF support on Business Days.
+||Authenticated||Local operating units that have subscribed to the restricted GLEIF section on gleif.org and have a login name and a password.
+||Authorized Changes||The rate of changes made by authorized Legal Entities persons.
+||Availability||Ability of a service to perform its agreed function when required.
+||Business Day||Business Day in Germany (Monday – Friday)
+||Description||Detailed description that also identifies the service interface and its outcomes.
+||Duplicate||Either one LEI code exists more than once or one Legal Entity has more than one LEI.
+||Duplicate Rate||Shows how many Duplicates exist at the end of a month based on the Global LEI Repository.
+||Essential Tasks||Essential Tasks that are required to be performed by the service provider to deliver the agreed service.
+||Essential tasks excluded from Third Party Services||Essential tasks that must not be delegated to a Third Party Service provider.
+||Examples of Third Party Assistance||The LOU may use Third Party Services to assist with its Essential Tasks but remains unrestrictedly responsible and liable for the execution of Essential Tasks. Subject to GLEIF’s approval which is set out in Appendix 14.
+||Excellent Quality Rate||The rate of LEI records that fulfill the excellent quality checks.
+||Expected Quality Rate||The rate of LEI records that fulfill the expected quality checks.
+||LEIs verified against a local authoritative source||The rate of verified LEIs against a local authoritative or other source.
