@@ -7,4 +7,19 @@
 
 # Capitalisation
 
+# Lists and bullet points
+
+There are two possible uses for bullet points, either
+ - continuation of a sentence in bullet form, or
+ - an unconnected list of items, such as:
+    - This
+    - That
+
+Sentences broken into bullets must use normal sentence punctuation, i.e. sentence capitalision (no capitals for a new line) and ending in some kind of terminator (e.g. "." or ":").
+
+Bullet points containing a list need:
+ - To be preceded by a terminator (in this case, ":")
+ - To start with a capital on each new line
+ - No ending punctuation
+
 # Spelling
