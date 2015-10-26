@@ -1,5 +1,5 @@
 Acronym  | Name | Notes
 ------------- | ------------- | ----------
-GLEIS|Global Legal Entity Identifier System | Easily confused with GLEIF; do not combine these
-LOU|Local Operating Unit |
-GLEIF|Global Legal Entity Identifier Foundation |
+_GLEIS_|Global Legal Entity Identifier System | Easily confused with GLEIF; do not combine these
+_LOU_|Local Operating Unit |
+_GLEIF_|Global Legal Entity Identifier Foundation |
