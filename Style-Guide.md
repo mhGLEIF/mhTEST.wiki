@@ -22,6 +22,10 @@ Bullet points containing a list need:
  - To start with a capital on each new line
  - No ending punctuation
 
+Bullet points that contains whole sentences can follow both sets of rules above, e.g.:
+ - Here is a full sentence.
+ - This is another one.
+
 # Spelling
 
 American English spelling to be used in all business communications and publications.
