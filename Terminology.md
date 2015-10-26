@@ -63,3 +63,18 @@ Acronym  | Name |AKA| Definition |Notes | Int/Ext|
 ||Excellent Quality Rate||The rate of LEI records that fulfill the excellent quality checks.
 ||Expected Quality Rate||The rate of LEI records that fulfill the expected quality checks.
 ||LEIs verified against a local authoritative source||The rate of verified LEIs against a local authoritative or other source.
+||LOU Tasks||Activities of the LOU in a GLEIF service to assure service delivery.
+||Name||Name of the service, using verbs to indicate actionable items.
+||Online Operation Time||Defines the online availability of services.
+||Other Service Providers||This is an example of a Third Party Service Provider. Please see Appendix 14.
+||Processing Time||Time of all involved parties (if not stated otherwise) to fulfill a service request.
+||Registration Agent||This is an example of a Third Party Service provider. Please see Appendix 14.
+||Required Quality Rate||The rate of LEI records that fulfill all required quality checks.
+||Response Time||Defines the maximum time to respond to a service request.||
+||Service Level||Commitment based on Service Level requirements. Ensures that the service is able to meet the GLEIS objectives.
+||Service Transfer Point||The definition of the system where the service is delivered to measure the accordant Service Level.
+||Tag Line||A short description that summarizes the service.
+||Update Frequency||How often a request for service will occur in a given period of time.||
+||Upload Failure Rate||The rate of LEI records that could not be successfully uploaded (due to false formats etc.).
+||Validation||Ensures complete, reasonable, sensible data within acceptable boundaries. To check data that is being entered.
+||Verification||Entered data matches exactly the validation source.
