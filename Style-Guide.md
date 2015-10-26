@@ -23,3 +23,5 @@ Bullet points containing a list need:
  - No ending punctuation
 
 # Spelling
+
+American English spelling to be used in all business communications and publications.
