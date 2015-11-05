@@ -10,8 +10,8 @@
 |Level 2, RCI and NI consultation with ROC||Future| xx
 |Branches||Future| xx
 |Individuals||Future| xx
-|UTI, public consultation CPMI-IOSCO||?| x
-|UPI (as soon as it starts) ||Future|x
-|ISO 20275 - legal entity forms|Code list management|New| x
-|Business register code list - public notary (in conjunction with Ricco, let’s discuss)|Code list management|New| x
+|UTI, public consultation CPMI-IOSCO||?| xx
+|UPI (as soon as it starts) ||Future|xx
+|ISO 20275 - legal entity forms|Code list management|New| xx
+|Business register code list - public notary (in conjunction with Ricco, let’s discuss)|Code list management|New| xx
 |MAPPING ANDERER IDS, E.G. BIC, BLOOMBERG, D&B ERTC ||Future|x
