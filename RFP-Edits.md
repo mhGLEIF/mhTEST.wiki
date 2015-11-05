@@ -6,10 +6,10 @@
 
 |Description|Requirement|New or Future?|In RFP?|
 |-----------|-----------|--------------|-------|
-|Level 2 public consultation||Future| x
-|Level 2, RCI and NI consultation with ROC||Future| x
-|Branches||Future| x
-|Individuals||Future| x
+|Level 2 public consultation||Future| xx
+|Level 2, RCI and NI consultation with ROC||Future| xx
+|Branches||Future| xx
+|Individuals||Future| xx
 |UTI, public consultation CPMI-IOSCO||?| x
 |UPI (as soon as it starts) ||Future|x
 |ISO 20275 - legal entity forms|Code list management|New| x
