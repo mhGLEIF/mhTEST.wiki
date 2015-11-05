@@ -1,6 +1,8 @@
+#References to follow up
+
 * GLEIF Vision and Mission Statement?
 
-Functional requirements, new & future
+#Functional requirements, new & future
 
 |Description|Requirement|New or Future?|In RFP?|
 |-----------|-----------|--------------|-------|
