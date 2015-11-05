@@ -14,4 +14,4 @@
 |UPI (as soon as it starts) ||Future|xx
 |ISO 20275 - legal entity forms|Code list management|New| xx
 |Business register code list - public notary (in conjunction with Ricco, let’s discuss)|Code list management|New| xx
-|MAPPING ANDERER IDS, E.G. BIC, BLOOMBERG, D&B ERTC ||Future|x
+|MAPPING ANDERER IDS, E.G. BIC, BLOOMBERG, D&B ERTC ||Future|xx
