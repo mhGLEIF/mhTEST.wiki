@@ -1,13 +1,15 @@
 * GLEIF Vision and Mission Statement?
 
-* Level 2 public consultation x
-* Level 2, RCI and NI consultation with ROC
-* Branches x
-* Individuals
-* UTI, public consultation CPMI-IOSCO
-* UPI (as soon as it starts)
-* ISO 20275 - legal entity forms
+Functional requirements, new & future
 
-* Business register code list - public notary (in conjunction with Ricco, let’s discuss) x
-
-* MAPPING ANDERER IDS, E.G. BIC, BLOOMBERG, D&B ERTC
+|Description|Requirement|New or Future?|In RFP?|
+|-----------|-----------|--------------|-------|
+|Level 2 public consultation||Future| x
+|Level 2, RCI and NI consultation with ROC||Future| x
+|Branches||Future| x
+|Individuals||Future| x
+|UTI, public consultation CPMI-IOSCO||?| x
+|UPI (as soon as it starts) ||Future|x
+|ISO 20275 - legal entity forms|Code list management|New| x
+|Business register code list - public notary (in conjunction with Ricco, let’s discuss)|Code list management|New| x
+|MAPPING ANDERER IDS, E.G. BIC, BLOOMBERG, D&B ERTC ||Future|x
