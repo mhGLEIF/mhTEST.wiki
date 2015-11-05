@@ -7,5 +7,7 @@
 * UTI, public consultation CPMI-IOSCO
 * UPI (as soon as it starts)
 * ISO 20275 - legal entity forms
-* Business register code list - public notary (in conjunction with Ricco, let’s discuss)
+
+* Business register code list - public notary (in conjunction with Ricco, let’s discuss) x
+
 * MAPPING ANDERER IDS, E.G. BIC, BLOOMBERG, D&B ERTC
